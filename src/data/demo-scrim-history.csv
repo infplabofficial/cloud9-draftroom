@@ -1,0 +1,93 @@
+# Gimhae Kings 2026 spring scrim block — classic draft (no fearless locks), 6 games.
+# DraftRoom demo data: game,side,team,kind,champion,role
+game,side,team,kind,champion,role
+1,blue,Gimhae Kings,ban,cyrin,
+1,red,Gimhae Kings,ban,aurel,
+1,blue,Gimhae Kings,ban,morrow,
+1,red,Gimhae Kings,ban,halvyn,
+1,blue,Gimhae Kings,ban,grosk,
+1,blue,Gimhae Kings,pick,kaelith,BOT
+1,red,Gimhae Kings,pick,wrenna,SUP
+1,blue,Gimhae Kings,pick,selvane,MID
+1,red,Gimhae Kings,pick,brakka,TOP
+1,blue,Gimhae Kings,pick,rask,JGL
+1,red,Han River FC,ban,torvald,
+1,blue,Han River FC,ban,ordan,
+1,red,Han River FC,ban,jorun,
+1,blue,Han River FC,ban,astrid,
+1,red,Han River FC,ban,daimon,
+2,blue,Gimhae Kings,ban,cyrin,
+2,red,Gimhae Kings,ban,aurel,
+2,blue,Gimhae Kings,ban,morrow,
+2,red,Gimhae Kings,ban,halvyn,
+2,blue,Gimhae Kings,ban,grosk,
+2,blue,Gimhae Kings,pick,kaelith,BOT
+2,red,Gimhae Kings,pick,wrenna,SUP
+2,blue,Gimhae Kings,pick,selvane,MID
+2,red,Gimhae Kings,pick,brakka,TOP
+2,blue,Gimhae Kings,pick,rask,JGL
+2,red,Han River FC,ban,torvald,
+2,blue,Han River FC,ban,ordan,
+2,red,Han River FC,ban,jorun,
+2,blue,Han River FC,ban,astrid,
+2,red,Han River FC,ban,corvin,
+3,blue,Gimhae Kings,ban,kaelith,
+3,red,Gimhae Kings,ban,wrenna,
+3,blue,Gimhae Kings,ban,selvane,
+3,red,Gimhae Kings,ban,aurel,
+3,blue,Gimhae Kings,ban,morrow,
+3,blue,Gimhae Kings,pick,cyrin,MID
+3,red,Gimhae Kings,pick,harlow,BOT
+3,blue,Gimhae Kings,pick,fennwick,SUP
+3,red,Gimhae Kings,pick,lothar,TOP
+3,blue,Gimhae Kings,pick,iskar,JGL
+3,red,Han River FC,ban,brakka,
+3,blue,Han River FC,ban,rask,
+3,red,Han River FC,ban,grosk,
+3,blue,Han River FC,ban,halvyn,
+3,red,Han River FC,ban,ordan,
+4,blue,Gimhae Kings,ban,kaelith,
+4,red,Gimhae Kings,ban,wrenna,
+4,blue,Gimhae Kings,ban,selvane,
+4,red,Gimhae Kings,ban,aurel,
+4,blue,Gimhae Kings,ban,grosk,
+4,blue,Gimhae Kings,pick,cyrin,MID
+4,red,Gimhae Kings,pick,harlow,BOT
+4,blue,Gimhae Kings,pick,fennwick,SUP
+4,red,Gimhae Kings,pick,lothar,TOP
+4,blue,Gimhae Kings,pick,iskar,JGL
+4,red,Han River FC,ban,brakka,
+4,blue,Han River FC,ban,rask,
+4,red,Han River FC,ban,morrow,
+4,blue,Han River FC,ban,halvyn,
+4,red,Han River FC,ban,torvald,
+5,blue,Gimhae Kings,ban,kaelith,
+5,red,Gimhae Kings,ban,harlow,
+5,blue,Gimhae Kings,ban,cyrin,
+5,red,Gimhae Kings,ban,fennwick,
+5,blue,Gimhae Kings,ban,lothar,
+5,blue,Gimhae Kings,pick,belwyn,MID
+5,red,Gimhae Kings,pick,zephira,BOT
+5,blue,Gimhae Kings,pick,rilla,SUP
+5,red,Gimhae Kings,pick,corvin,TOP
+5,blue,Gimhae Kings,pick,vayle,JGL
+5,red,Han River FC,ban,aurel,
+5,blue,Han River FC,ban,grosk,
+5,red,Han River FC,ban,morrow,
+5,blue,Han River FC,ban,brakka,
+5,red,Han River FC,ban,rask,
+6,blue,Gimhae Kings,ban,kaelith,
+6,red,Gimhae Kings,ban,harlow,
+6,blue,Gimhae Kings,ban,cyrin,
+6,red,Gimhae Kings,ban,fennwick,
+6,blue,Gimhae Kings,ban,morrow,
+6,blue,Gimhae Kings,pick,cyrin,MID
+6,red,Gimhae Kings,pick,zephira,BOT
+6,blue,Gimhae Kings,pick,rilla,SUP
+6,red,Gimhae Kings,pick,corvin,TOP
+6,blue,Gimhae Kings,pick,vayle,JGL
+6,red,Han River FC,ban,aurel,
+6,blue,Han River FC,ban,grosk,
+6,red,Han River FC,ban,brakka,
+6,blue,Han River FC,ban,lothar,
+6,red,Han River FC,ban,iskar,
